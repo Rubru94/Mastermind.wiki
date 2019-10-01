@@ -6,3 +6,9 @@
 **Diagrama UML 3 en Raya:**
 
 ![](https://www.plantuml.com/plantuml/img/PPB1JiCm38RlUOeUOQ9x0ZHD0tO5iKgSW-kfqTouIb9r5UBTQUCrfD1Bcp-_F_znglO-Q1VwbfHw8krzKHceD5ICNwgOdexqU7UllfVjrwvZYpR8Rk0BslZbKJjetdLRS_lITc4yy3MlUviuwFvN4KAevlLadXLec3tEnOw71s2A38YC0sjN2-AJh-W5qV2GQX4kfuWqd82QuCDOYovt7NkYY5j4GcqN8OK-0RlR71ptjfQE0qjuOX_aF0R_Hd7eCQnGwFqKIc2rEPyDz1J6R0hFISoILxspWadtKcpASYUpK3BLuh4iDqi7TNkBBLLbLixKbJaUDskqtUv4MYvzLjQTVmMrHrjF_z4F)
+
+***
+
+**Diagrama UML Desmostración inversión de dependencias:**
+
+https://www.plantuml.com/plantuml/img/SoWkIImgAStDuU9ApaaiBbO8I2qgpizJgERY32ufoinBLyXBp4s5Sz9JI_o0V0rDBiwo_CmKXM8e7qcj9YTNBSmmbyIIHAV4ubIGSH3rYMMf41iqe1OLW2bDX1wdqkBCl5GWWoWzSDLwUdPGjwEAmPp01NSBaaekXzIy5A3d0G00
