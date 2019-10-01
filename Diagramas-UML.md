@@ -10,7 +10,11 @@
 ***
 
 **Diagrama UML Desmostración inversión de dependencias:**
+
 **_WITHOUT:_**
+
 ![](https://www.plantuml.com/plantuml/img/SoWkIImgAStDuU9ApaaiBbO8I2qgpizJgERY32ufoinBLyXBp4s5Sz9JI_o0V0rDBiwo_CmKXM8e7qcj9YTNBSmmbyIIHAV4ubIGSH3rYMMf41iqe1OLW2bDX1wdqkBCl5GWWoWzSDLwUdPGjwEAmPp01NSBaaekXzIy5A3d0G00)
+
 **_WITH:_**
+
 ![](https://www.plantuml.com/plantuml/img/TL6x3eCm39pnLtWa2p-0L27KkQtKBmZWebGG43OigF_U49vgHHQVdVDTT4bOT2TzNG7abMR61tNSM1mXU4fdR8bMrnHlNKboSuDGGJ0qfa1U-WDP1V01C5QeU-cSlA9X8UlmkAxfWS9xzgPSiF55nTFM_8Qh5frg9ZHrMr5DLlXNfUspokHu9hPhfJqRImwCWEuSPTeTn_vovOOdBELPc-SSLRWarlgYSBBUJAFeiYJwFrj40HAoXVk1Bm00)
