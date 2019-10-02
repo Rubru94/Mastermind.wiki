@@ -9,7 +9,7 @@
 
 ***
 
-**Diagrama UML Desmostración inversión de dependencias:**
+**Diagrama UML Demostración inversión de dependencias:**
 
 **_WITHOUT:_**
 
